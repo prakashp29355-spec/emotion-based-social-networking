@@ -21,8 +21,3 @@ cd emotion-based-social-networking
 pip install -r requirements.txt
 python app.py
 
-Just to be clear on the first line — it's **three backtick characters** ( ``` ) on their own line. This closes the bash code block that started earlier. After that, add the Author and License sections as shown.
-
-Once done, tap **COMMIT CHANGES** and send me a screenshot to confirm.
-
-Add project details, tech stack, setup instructions, and author info
